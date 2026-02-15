@@ -1,0 +1,129 @@
+body {
+    margin: 0;
+    font-family: 'Quicksand', sans-serif;
+    background: linear-gradient(135deg,#ff9a9e,#fad0c4,#fbc2eb);
+    transition: 0.5s;
+}
+
+.hidden { display:none; }
+
+header {
+    display:flex;
+    justify-content:space-between;
+    padding:20px;
+    font-family:'Pacifico', cursive;
+    font-size:24px;
+    color:white;
+}
+
+button {
+    border:none;
+    padding:10px 15px;
+    border-radius:20px;
+    cursor:pointer;
+}
+
+.glass {
+    margin:40px auto;
+    width:90%;
+    max-width:900px;
+    padding:30px;
+    border-radius:25px;
+    background:rgba(255,255,255,0.2);
+    backdrop-filter:blur(20px);
+    box-shadow:0 10px 40px rgba(0,0,0,0.2);
+    transition:0.6s;
+}
+
+.reveal {
+    opacity:0;
+    transform:translateY(40px);
+}
+
+.reveal.active {
+    opacity:1;
+    transform:translateY(0);
+}
+
+.gallery {
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+    gap:15px;
+}
+
+.gallery img {
+    width:100%;
+    border-radius:20px;
+    transition:0.3s;
+}
+
+.gallery img:hover {
+    transform:scale(1.05) rotate(2deg);
+}
+
+/* Envelope */
+.envelope {
+    width:200px;
+    height:150px;
+    background:#ff6f91;
+    margin:auto;
+    position:relative;
+    cursor:pointer;
+    border-radius:10px;
+}
+
+.flap {
+    position:absolute;
+    top:0;
+    width:100%;
+    height:50%;
+    background:#ff3f6c;
+    transform-origin:top;
+    transition:0.6s;
+}
+
+.envelope.open .flap {
+    transform:rotateX(180deg);
+}
+
+.letter {
+    display:none;
+    padding:20px;
+    text-align:center;
+}
+
+.envelope.open .letter {
+    display:block;
+}
+
+/* Box Game */
+.box-game {
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:10px;
+}
+
+.box-game div {
+    height:60px;
+    background:#fff;
+    border-radius:15px;
+    cursor:pointer;
+}
+
+/* Memory Game */
+.memory-game {
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:10px;
+}
+
+.memory-game div {
+    height:70px;
+    background:#ffb6c1;
+    border-radius:15px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-size:24px;
+    cursor:pointer;
+}
